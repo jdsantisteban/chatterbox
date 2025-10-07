@@ -67,7 +67,7 @@ export default function App() {
         ) : (
           <div className="flex-1 grid place-items-center bg-gray-50">
             <div className="text-gray-500 px-4 text-center">
-              Select or create a public channel, then tap it to join.
+              Select or create a public channel, then click it to join.
             </div>
           </div>
         )}
