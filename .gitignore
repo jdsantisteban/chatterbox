@@ -1,0 +1,25 @@
+# Node & tooling
+**/node_modules/
+**/.vite/
+**/.cache/
+**/coverage/
+**/dist/
+**/build/
+.eslintcache
+
+# Env files (never commit secrets)
+.env
+.env.*
+!*.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS clutter
+.DS_Store
+Thumbs.db
